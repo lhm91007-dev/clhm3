@@ -1,0 +1,183 @@
+curriculum-luis-herra/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── assets/
+    └── curriculum-luis-herra.pdf   (tu CV en PDF)
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum - Luis Alonso Herra</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fa-solid fa-user"></i> Luis Alonso Herra Miranda</h1>
+    <p>Informática Empresarial | Automatización con IA</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('perfil')"><i class="fa-solid fa-id-card"></i> Perfil</button>
+    <button onclick="showSection('experiencia')"><i class="fa-solid fa-briefcase"></i> Experiencia</button>
+    <button onclick="showSection('habilidades')"><i class="fa-solid fa-laptop-code"></i> Habilidades</button>
+    <button onclick="showSection('formacion')"><i class="fa-solid fa-graduation-cap"></i> Formación</button>
+    <button onclick="showSection('blandas')"><i class="fa-solid fa-users"></i> Habilidades Blandas</button>
+  </nav>
+
+  <section id="perfil">
+    <h2>Perfil Profesional</h2>
+    <p>Técnico especializado en Informática Empresarial y Contabilidad con enfoque híbrido en soporte técnico avanzado y desarrollo digital. Optimización de procesos con IA y desarrollo web.</p>
+  </section>
+
+  <section id="experiencia">
+    <h2>Experiencia Laboral</h2>
+    <ul>
+      <li><b>Administrador y Desarrollador</b> | Proyecto-Multidigitalcr (2021–2026)</li>
+      <li><b>Auxiliar de Auditoría</b> | Grupo VMA (2025–2026)</li>
+      <li><b>Vendedor Retail</b> | Liberty - Claro (2025)</li>
+      <li><b>Auxiliar Canales Digitales</b> | Siman (2023–2024)</li>
+      <li><b>Auxiliar Contable</b> | Bufet Los Rojas (2016)</li>
+    </ul>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades Técnicas</h2>
+    <p>IA y Automatización, IT & Redes, Excel Avanzado, Diseño Digital, Idiomas.</p>
+  </section>
+
+  <section id="formacion">
+    <h2>Formación Académica</h2>
+    <p>Técnico en Informática Empresarial, Técnico Contable, Auxiliar Contable, Técnico Operante en Computadoras, Sociología (UNA).</p>
+  </section>
+
+  <section id="blandas">
+    <h2>Habilidades Blandas</h2>
+    <p>Comunicación Asertiva, Trabajo en Equipo, Aprendizaje acelerado, Resolución de conflictos.</p>
+  </section>
+
+  <div class="download">
+    <a href="assets/curriculum-luis-herra.pdf" download><i class="fa-solid fa-download"></i> Descargar CV</a>
+  </div>
+
+  <div class="icons">
+    <a href="https://wa.me/50688655240" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="tel:+50688655240"><i class="fa-solid fa-phone"></i></a>
+    <a href="mailto:lhm91007@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+  </div>
+
+  <div id="google_translate_element" style="text-align:center; margin-top:2rem;"></div>
+
+  <script src="js/script.js"></script>
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow-x: hidden;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url('https://www.transparenttextures.com/patterns/cubes.png');
+  animation: move 20s linear infinite;
+  opacity: 0.2;
+}
+@keyframes move {
+  from {background-position: 0 0;}
+  to {background-position: 1000px 1000px;}
+}
+header {
+  text-align: center;
+  padding: 2rem;
+}
+header h1 {
+  font-size: 2.5rem;
+  margin: 0;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+nav button {
+  background: #1abc9c;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav button:hover {
+  background: #16a085;
+}
+section {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: rgba(0,0,0,0.6);
+  padding: 1.5rem;
+  border-radius: 12px;
+  display: none;
+}
+section.active {
+  display: block;
+}
+.icons {
+  margin-top: 2rem;
+  text-align: center;
+}
+.icons a {
+  margin: 0 10px;
+  font-size: 2rem;
+  color: #1abc9c;
+  transition: 0.3s;
+}
+.icons a:hover {
+  color: #16a085;
+}
+.download {
+  display: block;
+  margin: 2rem auto;
+  text-align: center;
+}
+.download a {
+  background: #e74c3c;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.download a:hover {
+  background: #c0392b;
+}
+
+
+
+
+function showSection(id) {
+  document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'es'}, 'google_translate_element');
+}
